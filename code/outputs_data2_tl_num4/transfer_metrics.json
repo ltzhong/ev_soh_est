@@ -1,0 +1,14 @@
+{
+  "best_val_mae": 0.01093081384897232,
+  "best_val_rmse": 0.014540334232151508,
+  "test_mae": 0.012417275458574295,
+  "test_rmse": 0.01731395348906517,
+  "train_full_fusion_weights": {
+    "charge": 0.44526437145211195,
+    "discharge": 0.5547356287483964
+  },
+  "val_full_fusion_weights": {
+    "charge": 0.45026401216873896,
+    "discharge": 0.5497359903264696
+  }
+}

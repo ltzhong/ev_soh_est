@@ -1,0 +1,5 @@
+vehicle_name,mae,rmse,prediction_csv,plot_png,fusion_weight_charge
+Vehicle 17,0.012208652682602406,0.016220957040786743,G:\ev_soh_est\project\code\outputs_data2_tl_charge1\test_predictions_by_vehicle\Vehicle 17.csv,G:\ev_soh_est\project\code\outputs_data2_tl_charge1\test_plots_by_vehicle\Vehicle 17.png,1.0
+Vehicle 18,0.009418454021215439,0.012265236116945744,G:\ev_soh_est\project\code\outputs_data2_tl_charge1\test_predictions_by_vehicle\Vehicle 18.csv,G:\ev_soh_est\project\code\outputs_data2_tl_charge1\test_plots_by_vehicle\Vehicle 18.png,1.0
+Vehicle 19,0.013503978960216045,0.017375938594341278,G:\ev_soh_est\project\code\outputs_data2_tl_charge1\test_predictions_by_vehicle\Vehicle 19.csv,G:\ev_soh_est\project\code\outputs_data2_tl_charge1\test_plots_by_vehicle\Vehicle 19.png,0.9999999981281932
+Vehicle 20,0.01757792755961418,0.022298477590084076,G:\ev_soh_est\project\code\outputs_data2_tl_charge1\test_predictions_by_vehicle\Vehicle 20.csv,G:\ev_soh_est\project\code\outputs_data2_tl_charge1\test_plots_by_vehicle\Vehicle 20.png,1.0

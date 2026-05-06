@@ -1,0 +1,5 @@
+vehicle_name,mae,rmse,prediction_csv,plot_png,fusion_weight_charge,fusion_weight_discharge
+Vehicle 17,0.014072566293179989,0.02042260766029358,outputs_data2_tl_num1\test_predictions_by_vehicle\Vehicle 17.csv,outputs_data2_tl_num1\test_plots_by_vehicle\Vehicle 17.png,0.43616941472306786,0.5638305862999466
+Vehicle 18,0.010413570329546928,0.013973533175885677,outputs_data2_tl_num1\test_predictions_by_vehicle\Vehicle 18.csv,outputs_data2_tl_num1\test_plots_by_vehicle\Vehicle 18.png,0.43094071948947404,0.5690592866567824
+Vehicle 19,0.01189691387116909,0.015784261748194695,outputs_data2_tl_num1\test_predictions_by_vehicle\Vehicle 19.csv,outputs_data2_tl_num1\test_plots_by_vehicle\Vehicle 19.png,0.43404942280723885,0.5659505589370064
+Vehicle 20,0.023691164329648018,0.02975011058151722,outputs_data2_tl_num1\test_predictions_by_vehicle\Vehicle 20.csv,outputs_data2_tl_num1\test_plots_by_vehicle\Vehicle 20.png,0.4333642590722356,0.5666357358765233

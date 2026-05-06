@@ -1,0 +1,5 @@
+vehicle_name,mae,rmse,prediction_csv,plot_png
+Vehicle 17,0.010129562579095364,0.012933646328747272,outputs_data2_lstm_simple\test_predictions_by_vehicle\Vehicle 17.csv,outputs_data2_lstm_simple\test_plots_by_vehicle\Vehicle 17.png
+Vehicle 18,0.01166545320302248,0.016573945060372353,outputs_data2_lstm_simple\test_predictions_by_vehicle\Vehicle 18.csv,outputs_data2_lstm_simple\test_plots_by_vehicle\Vehicle 18.png
+Vehicle 19,0.011378169991075993,0.01687636226415634,outputs_data2_lstm_simple\test_predictions_by_vehicle\Vehicle 19.csv,outputs_data2_lstm_simple\test_plots_by_vehicle\Vehicle 19.png
+Vehicle 20,0.018655991181731224,0.023409616202116013,outputs_data2_lstm_simple\test_predictions_by_vehicle\Vehicle 20.csv,outputs_data2_lstm_simple\test_plots_by_vehicle\Vehicle 20.png

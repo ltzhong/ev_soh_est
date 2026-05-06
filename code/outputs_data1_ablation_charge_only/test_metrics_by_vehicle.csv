@@ -1,0 +1,5 @@
+vehicle_name,mae,rmse,prediction_csv,plot_png
+Vehicle 13,0.008634233847260475,0.010313406586647034,G:\ev_soh_est\project\code\outputs_data1_ablation_charge_only\test_predictions_by_vehicle\Vehicle 13.csv,G:\ev_soh_est\project\code\outputs_data1_ablation_charge_only\test_plots_by_vehicle\Vehicle 13.png
+Vehicle 14,0.009620282799005508,0.014590448699891567,G:\ev_soh_est\project\code\outputs_data1_ablation_charge_only\test_predictions_by_vehicle\Vehicle 14.csv,G:\ev_soh_est\project\code\outputs_data1_ablation_charge_only\test_plots_by_vehicle\Vehicle 14.png
+Vehicle 15,0.008248974569141865,0.011019951663911343,G:\ev_soh_est\project\code\outputs_data1_ablation_charge_only\test_predictions_by_vehicle\Vehicle 15.csv,G:\ev_soh_est\project\code\outputs_data1_ablation_charge_only\test_plots_by_vehicle\Vehicle 15.png
+Vehicle 16,0.01105588674545288,0.01410276722162962,G:\ev_soh_est\project\code\outputs_data1_ablation_charge_only\test_predictions_by_vehicle\Vehicle 16.csv,G:\ev_soh_est\project\code\outputs_data1_ablation_charge_only\test_plots_by_vehicle\Vehicle 16.png

@@ -1,0 +1,5 @@
+vehicle_name,mae,rmse,prediction_csv,plot_png
+Vehicle 13,0.008161007426679134,0.00994515884667635,G:\ev_soh_est\project\code\outputs_data1_ablation_no_feature_gate\test_predictions_by_vehicle\Vehicle 13.csv,G:\ev_soh_est\project\code\outputs_data1_ablation_no_feature_gate\test_plots_by_vehicle\Vehicle 13.png
+Vehicle 14,0.005677647422999144,0.007462186738848686,G:\ev_soh_est\project\code\outputs_data1_ablation_no_feature_gate\test_predictions_by_vehicle\Vehicle 14.csv,G:\ev_soh_est\project\code\outputs_data1_ablation_no_feature_gate\test_plots_by_vehicle\Vehicle 14.png
+Vehicle 15,0.007186970207840204,0.008919923566281796,G:\ev_soh_est\project\code\outputs_data1_ablation_no_feature_gate\test_predictions_by_vehicle\Vehicle 15.csv,G:\ev_soh_est\project\code\outputs_data1_ablation_no_feature_gate\test_plots_by_vehicle\Vehicle 15.png
+Vehicle 16,0.0073518939316272736,0.009260417893528938,G:\ev_soh_est\project\code\outputs_data1_ablation_no_feature_gate\test_predictions_by_vehicle\Vehicle 16.csv,G:\ev_soh_est\project\code\outputs_data1_ablation_no_feature_gate\test_plots_by_vehicle\Vehicle 16.png

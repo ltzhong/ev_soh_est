@@ -1,0 +1,5 @@
+vehicle_name,mae,rmse,prediction_csv,plot_png,fusion_weight_charge
+Vehicle 17,0.016897259280085564,0.022295266389846802,G:\ev_soh_est\project\code\outputs_data2_tl_ablation_charge_only\test_predictions_by_vehicle\Vehicle 17.csv,G:\ev_soh_est\project\code\outputs_data2_tl_ablation_charge_only\test_plots_by_vehicle\Vehicle 17.png,1.0
+Vehicle 18,0.01061586756259203,0.013741147704422474,G:\ev_soh_est\project\code\outputs_data2_tl_ablation_charge_only\test_predictions_by_vehicle\Vehicle 18.csv,G:\ev_soh_est\project\code\outputs_data2_tl_ablation_charge_only\test_plots_by_vehicle\Vehicle 18.png,1.0
+Vehicle 19,0.011511927470564842,0.014834227971732616,G:\ev_soh_est\project\code\outputs_data2_tl_ablation_charge_only\test_predictions_by_vehicle\Vehicle 19.csv,G:\ev_soh_est\project\code\outputs_data2_tl_ablation_charge_only\test_plots_by_vehicle\Vehicle 19.png,0.9999999981281932
+Vehicle 20,0.018570154905319214,0.022979101166129112,G:\ev_soh_est\project\code\outputs_data2_tl_ablation_charge_only\test_predictions_by_vehicle\Vehicle 20.csv,G:\ev_soh_est\project\code\outputs_data2_tl_ablation_charge_only\test_plots_by_vehicle\Vehicle 20.png,1.0
